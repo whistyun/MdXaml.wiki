@@ -17,7 +17,7 @@ If you want flowdocument which is converted from markdown, use MarkdownXamlConve
 MarkdownScrollViewer's Content accept indented markdown.
 indent-processing-rule is similar to `flexible_heredoc_nowdoc_syntaxes` in PHP7.3: the indentation of the closing tag dictates the amount of whitespace to strip from each line.
 
-[sample project](samples\render_example_direct.zip)
+[sample project](samples/render_example_direct.zip)
 
 **MainWindow.xaml**  
 ```xml
@@ -43,7 +43,7 @@ If you want to change the content dinamically ( for example view help text for u
 
 MarkdownScrollViewer has `Markdown` property to use binding.
 
-[sample project](samples\render_example_binding.zip)
+[sample project](samples/render_example_binding.zip)
 
 **MainWindow.xaml**
 ```xml
@@ -84,7 +84,7 @@ namespace render_example_binding
 
 ## Use Code-behind
 
-[sample project](samples\render_example_codebehind.zip)
+[sample project](samples/render_example_codebehind.zip)
 
 **MainWindow.xaml**
 ```xml
@@ -131,7 +131,7 @@ When `Source` property is changed, MarkdownScrollViewer loads markdown from set 
 
 `Source` property changing causes  `AssetPathRoot` property changing for loading relative path of the image
 
-[sample project](samples\render_example_resource.zip)
+[sample project](samples/render_example_resource.zip)
 
 **YourProject.csproj**  
 ```xml
