@@ -4,5 +4,5 @@ making...
 * [Enhanced markdown syntax](How-to-use-Enhanched-syntax)
 * How to customise style?
 
-* Image loading priority
+* [Image loading priority](Image-loading-priority)
 * Customise link click action
