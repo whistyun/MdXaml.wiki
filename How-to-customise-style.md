@@ -70,6 +70,29 @@ For example Heading1/Heading2 is Paragraph which has "Heading1"/"Heading2" tag.
 </mdxam:MarkdownScrollViewer>
 ```
 
-The existing style can be look here.
-https://github.com/whistyun/MdXaml/blob/master/MdXaml/Markdown.Style.xaml
-https://github.com/whistyun/MdXaml/blob/master/MdXaml/MarkdownMigFree.Style.xaml
+If you want include build-in style, use `Style.BasedOn` please.
+
+```xml
+<Style 
+    TargetType="FlowDocument"
+    BasedOn="{x:Static mdxam:MarkdownStyle.Standard}">
+    <Style.Resources>
+        <Style TargetType="Paragraph">
+            <Setter Property="Margin" Value="4, 2, 0, 6"/>
+            <Style.Triggers>
+                <Trigger Property="Tag" Value="Heading1">
+                    <Setter Property="FontSize"   Value="42" />
+                    <Setter Property="Foreground" Value="Red" />
+                    <Setter Property="FontWeight" Value="Light" />
+                    <Setter Property="Margin" Value="0"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Style.Resources>
+</Style>
+```
+
+
+The existing style can be look here.  
+[MdXaml] https://github.com/whistyun/MdXaml/blob/master/MdXaml/Markdown.Style.xaml  
+[MdXaml_migfree] https://github.com/whistyun/MdXaml/blob/master/MdXaml/MarkdownMigFree.Style.xaml
