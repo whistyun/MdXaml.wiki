@@ -5,7 +5,7 @@ If you want flowdocument which is converted from markdown, use MarkdownXamlConve
     * [Write markdown in Xaml](#Write-markdown-in-Xaml)
     * [Use Binding](#Use-Binding)
     * [Use Code-behind](#Use-Code-behind)
-    * [Load .md from Resource](#Load-.md-from-Resource)
+    * [Load .md from Resource](#Load-md-from-Resource)
 
 * [MarkdownXamlConverter](#MarkdownXamlConverter)
 
@@ -124,7 +124,7 @@ namespace render_example_codebehind
 
 ```
 
-## Load .md from Resource
+## Load md from Resource
 
 When `Source` property is changed, MarkdownScrollViewer loads markdown from set url.
 `Source` property accepts pack://, http://, https://, and file:// scheme.
