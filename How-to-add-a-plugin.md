@@ -7,14 +7,14 @@ There are two ways to inject plugins into MdXaml.
 The first is described in App.xaml. This applies to all `MarkdownScrollViewer`s.
 The second is described in `MarkdownScrollViewer` or `Markdown`. This applies to individual components.
 
-### 0 Add nupkg
+### Add nupkg
 
 `MdXaml.Plugins` is required for custormising plugin. And...
 
 * If you want html support, please add `MdXaml.Html`.
 * If you want svg support, please add `MdXaml.Svg`.
 
-### 1 Setup in App.xaml
+### Setup in App.xaml
 
 Add `MdXamlPlugins` to `Application.Resources`.
 Any value can be set for the resource key.
@@ -38,7 +38,7 @@ Any value can be set for the resource key.
 </Application>
 ```
 
-### 2 Individual settings at `Markdown` or `MarkdownScrollViewer`
+### Appendix: Individual settings at `Markdown` or `MarkdownScrollViewer`
 
 ```xml
 <!-- xmlns:mdxam="clr-namespace:MdXaml;assembly=MdXaml" -->
