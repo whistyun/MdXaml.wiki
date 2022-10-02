@@ -3,4 +3,4 @@
 * [How to customise style?](How-to-customise-style)
 * [Image loading priority](Image-loading-priority)
 * [Customise link click action](How-to-customise-linkaction)
-* [(0.16.0-alpha1)How to add a plugin?]((0.16.0-alpha1)-How-to-add-a-plugin.md)
+* [How to add a plugin? (add html and svg support)](How-to-add-a-plugin)

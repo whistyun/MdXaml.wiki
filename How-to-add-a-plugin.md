@@ -1,4 +1,4 @@
-A MdXaml plugin add syntax and additional supported image format.
+A MdXaml plugin add syntaxes and additional supported image formats.
 For now, there are two official plugins; MdXaml.Html to add html tag support and MdXaml.Svg to add SVG support.
 
 ## Samples
@@ -6,6 +6,13 @@ For now, there are two official plugins; MdXaml.Html to add html tag support and
 There are two ways to inject plugins into MdXaml.
 The first is described in App.xaml. This applies to all `MarkdownScrollViewer`s.
 The second is described in `MarkdownScrollViewer` or `Markdown`. This applies to individual components.
+
+### 0 Add nupkg
+
+`MdXaml.Plugins` is required for custormising plugin. And...
+
+* If you want html support, please add `MdXaml.Html`.
+* If you want svg support, please add `MdXaml.Svg`.
 
 ### 1 Setup in App.xaml
 
@@ -18,7 +25,7 @@ Any value can be set for the resource key.
 <Application x:Class="***"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:mdplug="clr-namespace:MdXaml.Plugins;assembly=MdXaml"
+             xmlns:mdplug="clr-namespace:MdXaml.Plugins;assembly=MdXaml.Plugins"
              xmlns:mdhtml="clr-namespace:MdXaml.Html;assembly=MdXaml.Html"
              xmlns:mdsvg="clr-namespace:MdXaml.Svg;assembly=MdXaml.Svg"
              StartupUri="***">
